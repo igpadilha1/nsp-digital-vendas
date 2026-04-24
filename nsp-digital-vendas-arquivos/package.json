@@ -1,0 +1,8 @@
+{
+  "name": "nsp-digital-vendas",
+  "version": "1.0.0",
+  "description": "Página de vendas NSP Digital",
+  "scripts": {
+    "start": "echo 'Servidor estático'"
+  }
+}
